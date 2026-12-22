@@ -4,7 +4,7 @@ import java.util.zip.GZIPInputStream
 
 plugins {
   id("java")
-  id("org.springframework.boot") version "4.2.0"
+  id("org.springframework.boot") version "4.2.1"
   id("io.freefair.lombok") version "9.8.3"
 }
 
