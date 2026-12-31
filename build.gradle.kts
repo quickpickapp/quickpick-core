@@ -53,7 +53,7 @@ dependencies {
 
   implementation("com.maxmind.geoip2:geoip2:5.3.0")
 
-  implementation("com.googlecode.owasp-java-html-sanitizer:owasp-java-html-sanitizer:20261227.1")
+  implementation("com.googlecode.owasp-java-html-sanitizer:owasp-java-html-sanitizer:20261228.1")
 
   implementation("com.google.api-client:google-api-client:2.9.4")
 
